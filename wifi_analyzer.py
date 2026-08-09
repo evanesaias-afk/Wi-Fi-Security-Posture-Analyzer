@@ -1,8 +1,8 @@
-"""Scan nearby Windows Wi-Fi networks and create a security posture dashboard."""
+"""Scan nearby Windows Wi-Fi networks and create a security posture dashboards"""
 
 from __future__ import annotations
 
-import os
+import os 
 import re
 import subprocess
 from pathlib import Path
@@ -172,4 +172,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main() 
